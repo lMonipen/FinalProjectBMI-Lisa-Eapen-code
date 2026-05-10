@@ -8,7 +8,7 @@ This is the main file where all model training and data collection took place.
 
 This folder includes all the images used during the experiment. Some of the images are alter multiple times during the
 program, so many inbetween images are not included to save storage. Due to the size of this folder, this file was compressed for
-storage. To access the images and all of the folders, unzip this file
+storage and uploaded to google drive. To access the images download the zip file from Drive and unzip the folder for all of the images.
 
 Images include:
 
